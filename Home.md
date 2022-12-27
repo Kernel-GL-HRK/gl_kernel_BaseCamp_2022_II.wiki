@@ -31,7 +31,7 @@ Press fork button on a main page of repository you want to fork
 `origin	git@github.com:yourname/gl_kernel_BaseCamp_2022_II.git (fetch)`  
 `origin	git@github.com:yourname/gl_kernel_BaseCamp_2022_II.git (push)`  
 ### Add remotes for your repository
-`$git remote add procamp git@github.com:Kernel-GL-HRK/gl_kernel_procamp_2021.git`   
+`$git remote add procamp git@github.com:Kernel-GL-HRK/gl_kernel_BaseCamp_2022_II.git`   
 This action allows you to update your local _main_ branch to sync new tasks.   
 `$git checkout main`&emsp;&emsp;&emsp;<- switch your local branch   
 `$git pull procamp`&emsp;&emsp;&emsp;<- your local _main_ branch will be updated with latest changes in _main_ bra of Kernel-GL-HRK repository   
@@ -39,7 +39,7 @@ This action allows you to update your local _main_ branch to sync new tasks.
 Decide which task your are going to implement
 Create branch from the appropriate task commit in your local main branch   
 For example you are going to implement task 3   
-`$git pull procamp main`&emsp;&emsp;&emsp;<- pull latest changes from Kernel-GL-HRK/gl_kernel_procamp_2021 repository in your local main branch  
+`$git pull procamp main`&emsp;&emsp;&emsp;<- pull latest changes from Kernel-GL-HRK/gl_kernel_BaseCamp_2022_II repository in your local main branch  
 `$git log --oneline`
 `ba6acd8 (HEAD -> main, origin/main, origin/HEAD) Task04: Add task for Lection 03`   
 `671ce49 TASK3: Add module task`   
