@@ -1,4 +1,4 @@
-#Welcome to the gl_kernel_BaseCamp_2022_II wiki!
+**Welcome to the gl_kernel_BaseCamp_2022_II wiki!**
 
 ## Commit naming convention
 Please use the following rule to create commit message
