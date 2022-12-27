@@ -63,5 +63,5 @@ Switch to a new branch, provide your changes and push them into you forked repos
 ### Push hometask 
 `git push origin `&emsp;&emsp;&emsp;<- new branch will appear in your forked repository
 ### Create pull request
-Your pull request should be created from the branch with your hometask to your personal branch in Kernel-GL-HRK/gl_kernel_procamp_2021 repository, **not** to main branch   
+Your pull request should be created from the branch with your hometask to your personal branch in Kernel-GL-HRK/gl_kernel_BaseCamp_2022_II repository, **not** to main branch   
 Please set label "Ready for review" to indicate your changes are ready.
