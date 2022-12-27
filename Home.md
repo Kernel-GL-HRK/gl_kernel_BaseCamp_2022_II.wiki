@@ -24,12 +24,12 @@ Press fork button on a main page of repository you want to fork
 
 ## How to perform development
 ### Clone your forked repository
-`$git clone git@github.com:yourname/gl_kernel_procamp_2021.git`
+`$git clone git@github.com:Kernel-GL-HRK/gl_kernel_BaseCamp_2022_II.git`
 ### Check remotes for your repository
-`$cd gl_kernel_procamp_2021`  
+`$cd gl_kernel_BaseCamp_2022_II`  
 `$git remote --v`  
-`origin	git@github.com:yourname/gl_kernel_procamp_2021.git (fetch)`  
-`origin	git@github.com:yourname/gl_kernel_procamp_2021.git (push)`  
+`origin	git@github.com:yourname/gl_kernel_BaseCamp_2022_II.git (fetch)`  
+`origin	git@github.com:yourname/gl_kernel_BaseCamp_2022_II.git (push)`  
 ### Add remotes for your repository
 `$git remote add procamp git@github.com:Kernel-GL-HRK/gl_kernel_procamp_2021.git`   
 This action allows you to update your local _main_ branch to sync new tasks.   
@@ -47,14 +47,14 @@ For example you are going to implement task 3
 `ad87954 TASK1: Add git task`  
 `c9bdf80 Initial commit`  
 
-Your homework should be perfored in separate branch which is created from proper commit:   
+Your homework should be performed in a separate branch which is created from the proper commit:   
 `$git branch 03_Module_HomeWork 671ce49`&emsp;&emsp;&emsp;<- create new branch based on commit `671ce49 TASK3: Add module task`   
 `$git branch`  
 `  03_Module_HomeWork`  
 `* main`  
-This action allows to minimize commits number in your pull request.   
+This action allows minimizing the commits number in your pull request.   
    
-Switch to new branch, provide your changes and push them into you forked repository
+Switch to a new branch, provide your changes and push them into you forked repository
 ### Check codestyle
    Please check your file before creating pull request with code-stile checker   
    Script is located in kernel/scripts directory: _buildroot-2021.02.7/output/build/linux-5.10.7/scripts$_   
